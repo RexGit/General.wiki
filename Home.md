@@ -1,1 +1,3 @@
-List of plugins
+List of plugins:
+
+[[Animated Enemies|Animated Enemies]]
